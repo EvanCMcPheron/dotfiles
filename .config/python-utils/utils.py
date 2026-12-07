@@ -1,4 +1,5 @@
 import numpy as np
+from pyperclip import copy
 
 def add_arrow(line, position=None, direction='right', size=15, color=None):
     """
@@ -37,3 +38,7 @@ def add_arrows(line, cnt, direction='right', size=15, color=None):
     l = len(xval)//(cnt+1)
     for i in range(cnt):
         add_arrow(line, position=xval[(i+1)*l], direction=direction, size=size, color=color)
+
+def fin(v):
+    copy(v)
+    return v
