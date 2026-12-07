@@ -19,7 +19,7 @@ hl.window_rule({ match = { float = true }, opacity = "1.0 override 1.0 override"
 -- Vesktop: kill border/blur so the transparent theme reads as see-through, not frosted
 hl.window_rule({
     name  = "vesktop-no-border-no-blur",
-    match = { class = "^(vesktop)$" },
+    match = { class = "dev.vencord.Vesktop" },
 	border_color = "rgba(FF000000)",
     rounding    = 0,
     no_blur     = false,
