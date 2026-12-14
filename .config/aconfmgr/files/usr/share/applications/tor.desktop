@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=TOR Browser
+GenericName=Anonymous Web Browser
+Exec=/usr/bin/flatpak run org.torproject.torbrowser-launcher
+Type=Application
+Keywords=Security; Secrecy; Onion; Browser;
+Icon=tor
+StartupNotify=false

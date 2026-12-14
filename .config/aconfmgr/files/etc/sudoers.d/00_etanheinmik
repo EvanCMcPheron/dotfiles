@@ -1,0 +1,1 @@
+etanheinmik ALL=(ALL) ALL, NOPASSWD: sudoedit, /usr/bin/systemctl poweroff, /usr/bin/systemctl hibernate, /usr/bin/systemctl suspend-then-hibernate

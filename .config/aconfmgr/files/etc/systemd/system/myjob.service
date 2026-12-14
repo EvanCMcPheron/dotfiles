@@ -1,0 +1,7 @@
+[Unit]
+Description=Git Daily Task
+
+[Service]
+Type=oneshot
+ExecStart=/home/etanheinmik/Projects/c-farm-src/run.sh
+User=etanheinmik

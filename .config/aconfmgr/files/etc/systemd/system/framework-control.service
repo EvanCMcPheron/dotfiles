@@ -1,0 +1,11 @@
+[Unit]
+Description=Configure Framework hardware through a web app interface.
+Before=display-manager.service
+After=bolt.service
+
+[Service]
+Type=idle
+ExecStart=/nix/var/nix/profiles/default/bin/framework-control
+
+[Install]
+WantedBy=graphical.target

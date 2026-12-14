@@ -1,0 +1,78 @@
+{
+  "fan": {
+    "mode": "curve",
+    "manual": {
+      "duty_pct": 70
+    },
+    "curve": {
+      "sensors": [
+        "cpu@4c",
+        "cpu_f75303@4d",
+        "ddr_f75303@4d",
+        "local_f75303@4d"
+      ],
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          60,
+          37
+        ],
+        [
+          70,
+          80
+        ],
+        [
+          87,
+          100
+        ]
+      ],
+      "hysteresis_c": 1,
+      "rate_limit_pct_per_step": 1,
+      "poll_ms": 500
+    }
+  },
+  "power": {
+    "ac": {
+      "epp_preference": {
+        "enabled": true,
+        "value": "balance_power"
+      },
+      "governor": {
+        "enabled": true,
+        "value": "powersave"
+      }
+    },
+    "battery": {
+      "epp_preference": {
+        "enabled": true,
+        "value": "power"
+      },
+      "governor": {
+        "enabled": true,
+        "value": "powersave"
+      }
+    }
+  },
+  "battery": {
+    "charge_limit_max_pct": {
+      "enabled": true,
+      "value": 90
+    }
+  },
+  "updates": {
+    "auto_install": false
+  },
+  "telemetry": {
+    "poll_ms": 2000,
+    "retain_seconds": 1800
+  },
+  "ui": {
+    "theme": "light"
+  },
+  "framework_tool": {
+    "latest": true
+  }
+}

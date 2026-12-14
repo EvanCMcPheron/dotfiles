@@ -1,0 +1,1 @@
+Defaults secure_path="/usr/local/sbin:/usr/local/bin:/usr/bin:/nix/var/nix/profiles/default/bin:/home/etanheinmik/.nix-profile/bin"

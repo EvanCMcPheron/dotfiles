@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Warehouse
+Comment=GUI for installing and running flatpak apps
+Exec=/usr/bin/flatpak run io.github.flattool.Warehouse
+Icon=steam
+Terminal=false
+Type=Application
+Categories=Network;FileTransfer;Game;
+Keywords=flatpak;gui;manager;apps;applications;

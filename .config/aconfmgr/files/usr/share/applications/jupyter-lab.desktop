@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Jupyter Lab
+Exec=bash -c 'source ~/PyVenv/bin/activate ; jupyter-lab ' %U
+Terminal=true
+Type=Application
+Icon=Python
+# StartupWMClass=vesktop
+GenericName=Python
+Categories=Coding;
+Keywords=Python;Notebook;Lab;Calculator;
+# MimeType=x-scheme-handler/discord;
+Comment=Load Jupyter Lab

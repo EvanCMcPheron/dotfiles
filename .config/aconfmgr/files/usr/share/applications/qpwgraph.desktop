@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=QPW Graph
+Comment=Graph Editor for PipeWire
+GenericName=Audio Manager
+Exec=/home/etanheinmik/packages/qpwgraph/build/src/qpwgraph
+Icon=mailspring
+Type=Application
+StartupNotify=true
+StartupWMClass=Mailspring
+Categories=GNOME;GTK;Audio;Settings;Manager;
+Keywords=Audio;Settings;Manager;
+

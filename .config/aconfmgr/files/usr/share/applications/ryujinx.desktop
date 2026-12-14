@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Ryujinx
+GenericName=Nintendo Switch
+Icon=switch
+Exec=ryujinx.AppImage
+Terminal=false
+Categories=Game;Gaming
+Keywords=Emulator;Switch;Nintendo;Console;Tomadachi

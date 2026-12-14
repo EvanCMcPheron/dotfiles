@@ -1,0 +1,9 @@
+# --- added by 'extra-pkgs save' on 2026-12-14; sort/comment these ---
+nixpkgs#direnv
+nixpkgs#framework-tool
+nixpkgs#freerdp
+nixpkgs#gopls
+nixpkgs#openmm
+nixpkgs#pyright
+nixpkgs#python314Packages.python-lsp-server
+nixpkgs#texliveFull

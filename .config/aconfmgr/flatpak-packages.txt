@@ -1,0 +1,28 @@
+# --- added by 'extra-pkgs save' on 2026-12-14; sort/comment these ---
+remote user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+remote system flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+system flathub app.ytmdesktop.ytmdesktop
+system flathub com.dec05eba.gpu_screen_recorder
+system flathub com.github.tchx84.Flatseal
+system flathub com.modrinth.ModrinthApp
+system flathub com.obsproject.Studio
+system flathub com.prusa3d.PrusaSlicer
+system flathub com.usebottles.bottles
+system flathub dev.eden_emu.eden
+system flathub dev.vencord.Vesktop
+system flathub io.github.cosmic_utils.camera
+system flathub io.github.C_Yassin.FlameGet
+system flathub io.github.flattool.Warehouse
+system flathub io.github.seinedkoda.kisel
+system flathub io.missioncenter.MissionCenter
+system flathub net.lutris.Lutris
+system flathub org.DolphinEmu.dolphin-emu
+system flathub org.gimp.GIMP
+system flathub org.pvermeer.WebAppHub
+system flathub org.qbittorrent.qBittorrent
+system flathub org.torproject.torbrowser-launcher
+system flathub org.vinegarhq.Sober
+user flathub com.dec05eba.gpu_screen_recorder
+user flathub io.github.ecotubehq.player
+user flathub io.github.kolunmi.Bazaar
+user flathub org.gnome.Showtime

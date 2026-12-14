@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Sober
+Comment=Roblox on Linux
+GenericName=Roblox
+Exec=flatpak run org.vinegarhq.Sober %U
+Icon=mailspring
+Type=Application
+StartupNotify=true
+StartupWMClass=Mailspring
+Categories=GNOME;GTK;Network;Email;
+Keywords=game;roblox;
