@@ -5,6 +5,7 @@ set -x PATH /home/etanheinmik/.cargo/bin/ $PATH
 set -x PATH /home/etanheinmik/classes/ece391/riscv/bin $PATH
 set -x PATH /home/etanheinmik/.nix-profile/bin $PATH
 set -x PATH /home/etanheinmik/ $PATH
+set -x PATH /home/etanheinmik/.config/Utils/ $PATH
 
 if status is-interactive
   function fish_user_key_bindings
