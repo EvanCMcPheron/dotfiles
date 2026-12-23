@@ -536,3 +536,126 @@ SetFileProperty /var/cache/apt/archives group _apt
 SetFileProperty /var/cache/apt/archives owner _apt
 SetFileProperty /var/cache/apt group _apt
 SetFileProperty /var/cache/apt owner _apt
+
+
+# Wed Dec 23 02:27:36 PM CST 2026 - Unknown packages
+
+
+AddPackage dnsmasq # Lightweight, easy to configure DNS forwarder and DHCP server
+AddPackage edk2-ovmf # Firmware for Virtual Machines (x86_64, i686 on x86_64)
+AddPackage noctalia-greeter # Minimal greetd greeter matching the look and feel of Noctalia Shell
+AddPackage pacman-contrib # Contributed scripts and tools for pacman systems
+AddPackage rebuild-detector # Detects which packages need to be rebuilt
+AddPackage virt-manager # Desktop user interface for managing virtual machines
+AddPackage zoxide # A smarter cd command for your terminal
+
+
+# Wed Dec 23 02:27:37 PM CST 2026 - Unknown foreign packages
+
+
+AddPackage --foreign floorp-bin # Firefox-based web browser focused on performance and customizability
+
+
+# Wed Dec 23 02:27:37 PM CST 2026 - Missing foreign packages
+
+
+RemovePackage --foreign batify
+RemovePackage --foreign dwarffortress-phoebus
+RemovePackage --foreign fritzing
+RemovePackage --foreign illum-git
+RemovePackage --foreign ncurses5-compat-libs
+RemovePackage --foreign nmrs
+RemovePackage --foreign noctalia-greeter
+RemovePackage --foreign syshud
+RemovePackage --foreign syspower
+RemovePackage --foreign ticktick
+RemovePackage --foreign vigiland-git
+RemovePackage --foreign webkit2gtk
+RemovePackage --foreign wluma
+RemovePackage --foreign yay-debug
+RemovePackage --foreign zoi-bin
+RemovePackage --foreign zoxide-git
+
+
+# Wed Dec 23 02:27:37 PM CST 2026 - Extra files
+
+
+RemoveFile /usr/share/hypr/wall0.png
+RemoveFile /usr/share/hypr
+RemoveFile /usr/share/desktop-directories/cisco-secure-client.directory
+RemoveFile /usr/share/desktop-directories
+RemoveFile /etc/xdg/menus/applications-merged/cisco-secure-client.menu
+RemoveFile /etc/xdg/menus/applications-merged
+RemoveFile /etc/xdg/menus
+RemoveFile /etc/xdg
+RemoveFile /etc/cdi/nvidia.yaml
+
+
+# Wed Dec 23 02:27:37 PM CST 2026 - New / changed files
+
+
+CopyFile /etc/NetworkManager/conf.d/wifi-powersave.conf
+CreateLink /etc/fonts/conf.d/48-guessfamily.conf /usr/share/fontconfig/conf.default/48-guessfamily.conf
+CopyFile /etc/libvirt/nwfilter/allow-arp.xml
+CopyFile /etc/libvirt/nwfilter/allow-dhcp-server.xml
+CopyFile /etc/libvirt/nwfilter/allow-dhcp.xml
+CopyFile /etc/libvirt/nwfilter/allow-dhcpv6-server.xml
+CopyFile /etc/libvirt/nwfilter/allow-dhcpv6.xml
+CopyFile /etc/libvirt/nwfilter/allow-incoming-ipv4.xml
+CopyFile /etc/libvirt/nwfilter/allow-incoming-ipv6.xml
+CopyFile /etc/libvirt/nwfilter/allow-ipv4.xml
+CopyFile /etc/libvirt/nwfilter/allow-ipv6.xml
+CopyFile /etc/libvirt/nwfilter/clean-traffic-gateway.xml
+CopyFile /etc/libvirt/nwfilter/clean-traffic.xml
+CopyFile /etc/libvirt/nwfilter/no-arp-ip-spoofing.xml
+CopyFile /etc/libvirt/nwfilter/no-arp-mac-spoofing.xml
+CopyFile /etc/libvirt/nwfilter/no-arp-spoofing.xml
+CopyFile /etc/libvirt/nwfilter/no-ip-multicast.xml
+CopyFile /etc/libvirt/nwfilter/no-ip-spoofing.xml
+CopyFile /etc/libvirt/nwfilter/no-ipv6-multicast.xml
+CopyFile /etc/libvirt/nwfilter/no-ipv6-spoofing.xml
+CopyFile /etc/libvirt/nwfilter/no-mac-broadcast.xml
+CopyFile /etc/libvirt/nwfilter/no-mac-spoofing.xml
+CopyFile /etc/libvirt/nwfilter/no-other-l2-traffic.xml
+CopyFile /etc/libvirt/nwfilter/no-other-rarp-traffic.xml
+CopyFile /etc/libvirt/nwfilter/qemu-announce-self-rarp.xml
+CopyFile /etc/libvirt/nwfilter/qemu-announce-self.xml
+CopyFile /etc/libvirt/qemu/networks/default.xml
+CreateLink /etc/systemd/system/multi-user.target.wants/libvirtd.service /usr/lib/systemd/system/libvirtd.service
+CreateLink /etc/systemd/system/sockets.target.wants/libvirtd-admin.socket /usr/lib/systemd/system/libvirtd-admin.socket
+CreateLink /etc/systemd/system/sockets.target.wants/libvirtd-ro.socket /usr/lib/systemd/system/libvirtd-ro.socket
+CreateLink /etc/systemd/system/sockets.target.wants/libvirtd.socket /usr/lib/systemd/system/libvirtd.socket
+CreateLink /etc/systemd/system/sockets.target.wants/virtlockd-admin.socket /usr/lib/systemd/system/virtlockd-admin.socket
+CreateLink /etc/systemd/system/sockets.target.wants/virtlockd.socket /usr/lib/systemd/system/virtlockd.socket
+CreateLink /etc/systemd/system/sockets.target.wants/virtlogd-admin.socket /usr/lib/systemd/system/virtlogd-admin.socket
+CreateLink /etc/systemd/system/sockets.target.wants/virtlogd.socket /usr/lib/systemd/system/virtlogd.socket
+CopyFile /etc/tpm2-tss/fapi-profiles/P_ECCP384SHA384.json
+CopyFile /etc/tpm2-tss/fapi-profiles/P_RSA3072SHA384.json
+CreateDir /opt/cisco/secureclient/CustomerExperienceFeedback/outbound
+CopyFile /usr/lib/firefox/config.js
+CopyFile /usr/lib/firefox/defaults/pref/config-prefs.js
+CopyFile /usr/lib/floorp/config.js
+CopyFile /usr/lib/floorp/defaults/pref/config-prefs.js
+CopyFile /etc/framework-control/config.json
+CopyFile /etc/group
+CopyFile /etc/passwd
+CopyFile /etc/resolv.conf
+CopyFile /opt/cisco/secureclient/CustomerExperienceFeedback/history
+RemoveFile /opt/cisco/secureclient/CustomerExperienceFeedback/moduledata/vpn.cef.temp
+CreateFile /opt/cisco/secureclient/CustomerExperienceFeedback/moduledata/vpn.cef.temp > /dev/null
+CopyFile /usr/lib/vlc/plugins/plugins.dat
+
+
+# Wed Dec 23 02:27:37 PM CST 2026 - New file properties
+
+
+SetFileProperty / mode 555
+SetFileProperty /etc/ssl/private mode 755
+
+
+# Wed Dec 23 02:27:37 PM CST 2026 - Extra file properties
+
+
+SetFileProperty /etc/udev/rules.d/99-batify.rules deleted ''
+SetFileProperty /usr/bin/groupmems group ''
+SetFileProperty /usr/bin/groupmems mode ''

@@ -20,7 +20,7 @@ audio:x:996:brltty
 disk:x:995:
 input:x:994:brltty,etanheinmik
 kmem:x:993:
-kvm:x:992:
+kvm:x:992:etanheinmik,libvirt-qemu
 lp:x:991:cups
 optical:x:990:
 render:x:989:
@@ -80,3 +80,9 @@ passim:x:950:
 cups:x:209:
 nixbld:x:949:nixbld01,nixbld02,nixbld03,nixbld04,nixbld05,nixbld06,nixbld07,nixbld08,nixbld09,nixbld10,nixbld1,nixbld2,nixbld3,nixbld4,nixbld5,nixbld6,nixbld7,nixbld8,nixbld9
 greeter:x:938:
+systemd-imds:x:937:
+libvirt:x:1003:etanheinmik
+virtlogin:x:936:
+dnsmasq:x:935:
+libvirt-qemu:x:934:
+spice-webdavd:x:933:

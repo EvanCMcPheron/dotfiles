@@ -26,3 +26,6 @@ user flathub com.dec05eba.gpu_screen_recorder
 user flathub io.github.ecotubehq.player
 user flathub io.github.kolunmi.Bazaar
 user flathub org.gnome.Showtime
+
+# --- added by 'extra-pkgs save' on 2026-12-23; sort/comment these ---
+system flathub com.overwolf.curseforge

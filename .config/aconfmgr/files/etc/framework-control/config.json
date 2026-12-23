@@ -38,7 +38,7 @@
     "ac": {
       "epp_preference": {
         "enabled": true,
-        "value": "balance_power"
+        "value": "power"
       },
       "governor": {
         "enabled": true,
