@@ -93,6 +93,15 @@ end
       # Commands to run in interactive sessions can go here
 
   starship init fish | source
+
+  # Redraw the full prompt on Enter so its timestamp is the command's start time
+  function starship_transient_prompt_func
+    starship prompt $argv
+  end
+  function starship_transient_rprompt_func
+    starship prompt --right $argv
+  end
+  enable_transience
   
 
   alias ding="pw-play ~/Music/ding.mp3"
