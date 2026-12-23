@@ -96,7 +96,9 @@ end
 
   # Redraw the full prompt on Enter so its timestamp is the command's start time
   function starship_transient_prompt_func
-    starship prompt $argv
+    # Strip starship's leading "clear to end of screen" code: on this redraw it
+    # would erase the command just typed, and fish wouldn't draw it again
+    starship prompt $argv | string replace \e'[J' '' | string collect --no-trim-newlines
   end
   function starship_transient_rprompt_func
     starship prompt --right $argv
