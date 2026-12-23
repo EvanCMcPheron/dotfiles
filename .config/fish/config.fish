@@ -92,20 +92,6 @@ end
   zoxide init fish --cmd cd | source
       # Commands to run in interactive sessions can go here
 
-  starship init fish | source
-
-  # Redraw the full prompt on Enter so its timestamp is the command's start time
-  function starship_transient_prompt_func
-    # Strip starship's leading "clear to end of screen" code: on this redraw it
-    # would erase the command just typed, and fish wouldn't draw it again
-    starship prompt $argv | string replace \e'[J' '' | string collect --no-trim-newlines
-  end
-  function starship_transient_rprompt_func
-    starship prompt --right $argv
-  end
-  enable_transience
-  
-
   alias ding="pw-play ~/Music/ding.mp3"
 
   if not pgrep -f kanata > /dev/null
@@ -133,3 +119,19 @@ else
 end
 # <<< conda initialize <<<
 
+# Keep this after the conda block: conda wraps fish_prompt and drops the argument
+# that tells starship the prompt is being redrawn on Enter
+if status is-interactive
+  starship init fish | source
+
+  # Redraw the full prompt on Enter so its timestamp is the command's start time
+  function starship_transient_prompt_func
+    # Strip starship's leading "clear to end of screen" code: on this redraw it
+    # would erase the command just typed, and fish wouldn't draw it again
+    starship prompt $argv | string replace \e'[J' '' | string collect --no-trim-newlines
+  end
+  function starship_transient_rprompt_func
+    starship prompt --right $argv
+  end
+  enable_transience
+end
