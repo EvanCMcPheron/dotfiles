@@ -144,8 +144,8 @@ hl.bind(MAIN_MOD_KEY .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }), { 
 hl.bind(MAIN_MOD_KEY .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }), { description = "Scroll to previous workspace" })
 
 -- Mouse window drag / resize
-hl.bind(MAIN_MOD_KEY .. " + mouse:272", hl.dsp.window.drag(), { description = "Drag window with mouse" })
-hl.bind(MAIN_MOD_KEY .. " + mouse:273", hl.dsp.window.resize(), { description = "Resize window with mouse" })
+hl.bind(MAIN_MOD_KEY .. " + CTRL + mouse:272", hl.dsp.window.drag(), { description = "Drag window with mouse" })
+hl.bind(MAIN_MOD_KEY .. " + mouse:272", hl.dsp.window.resize(), { description = "Resize window with mouse" })
 
 -- Media / volume
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(NOCTALIA_IPC_CMD .. "volume-up"), { locked = true, repeating = true, description = "Raise volume" })
