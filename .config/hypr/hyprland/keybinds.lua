@@ -171,3 +171,15 @@ hl.bind("CTRL + XF86AudioNext", hl.dsp.exec_cmd(NOCTALIA_IPC_CMD .. "media next-
 hl.bind("CTRL + XF86AudioPrev", hl.dsp.exec_cmd(NOCTALIA_IPC_CMD .. "media prev-player"), { locked = true, description = "Switch to previous media player" })
 
 hl.bind("ALT + TAB", hl.dsp.exec_cmd(WINDOW_SWITCHER_CMD), { description = "Open window switcher" })
+
+-- Gestures >:D
+hl.gesture {fingers = 3, direction = "horizontal", action = "workspace"}
+hl.gesture({ fingers = 2, direction = "pinch", action = "cursor_zoom", zoom_level = 1, mode = "live" })
+hl.gesture({
+    fingers = 3, direction = "left", mods = "CTRL",
+    action = function() hl.dispatch(hl.dsp.focus({ workspace = "m+1" })) end,
+})
+hl.gesture({
+    fingers = 3, direction = "right", mods = "CTRL",
+    action = function() hl.dispatch(hl.dsp.focus({ workspace = "m-1" })) end,
+})
