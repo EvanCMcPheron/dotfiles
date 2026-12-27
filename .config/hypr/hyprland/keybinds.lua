@@ -50,7 +50,7 @@ hl.bind(MAIN_MOD_KEY .. " + C", hl.dsp.window.close(), { description = "Close fo
 hl.bind(MAIN_MOD_KEY .. " + ALT + L", hl.dsp.exec_cmd("loginctl lock-session"), { description = "Lock session" })
 hl.bind("SUPER + CTRL + SPACE", hl.dsp.exec_cmd(POWERMENU_CMD), { description = "Open power menu" })
 hl.bind(MAIN_MOD_KEY .. " + SHIFT + R", hl.dsp.exec_cmd("hyprctl reload"), { description = "Reload Hyprland config" })
-hl.bind(MAIN_MOD_KEY .. " + V", hl.dsp.exec_cmd(CLIPBOARD_CMD), { description = "Open clipboard history" })
+hl.bind(MAIN_MOD_KEY .. " + SHIFT + V", hl.dsp.exec_cmd(CLIPBOARD_CMD), { description = "Open clipboard history" })
 hl.bind(MAIN_MOD_KEY .. "  + SHIFT + SLASH", hl.dsp.exec_cmd(BINDINGS_INFO_CMD), { description = "Open Keybindings" })
 hl.bind(MAIN_MOD_KEY .. " + SHIFT + D", hl.dsp.exec_cmd(CLEAR_NOTIFICATIONS_CMD), { description = "Clear (Delete) Notifications" })
 hl.bind(MAIN_MOD_KEY .. " + CTRL + D", hl.dsp.exec_cmd(DND_CMD), { description = "Toggle Do Not Disturb (DND)" })
@@ -144,7 +144,7 @@ hl.bind(MAIN_MOD_KEY .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }), { 
 hl.bind(MAIN_MOD_KEY .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }), { description = "Scroll to previous workspace" })
 
 -- Mouse window drag / resize
-hl.bind(MAIN_MOD_KEY .. " + CTRL + mouse:272", hl.dsp.window.drag(), { description = "Drag window with mouse" })
+hl.bind(MAIN_MOD_KEY .. " + SHIFT + mouse:272", hl.dsp.window.drag(), { description = "Drag window with mouse" })
 hl.bind(MAIN_MOD_KEY .. " + mouse:272", hl.dsp.window.resize(), { description = "Resize window with mouse" })
 
 -- Media / volume
