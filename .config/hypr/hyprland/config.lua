@@ -64,4 +64,8 @@ hl.config({
 			clickfinger_behavior = true,
         },
     },
+	gestures = {
+        workspace_swipe_use_r = true,
+        workspace_swipe_create_new = true,
+    },
 })
