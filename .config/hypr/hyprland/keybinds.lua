@@ -64,7 +64,7 @@ hl.bind(MAIN_MOD_KEY .. " + SHIFT + F", hl.dsp.window.pin(), { description = "Pi
 hl.bind(MAIN_MOD_KEY .. " + CTRL + F", hl.dsp.window.cycle_next({ next = true }), { description = "Cycle to next window" })
 hl.bind("F11", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }), { description = "Toggle fullscreen" })
 hl.bind(MAIN_MOD_KEY .. " + CTRL + v", hl.dsp.window.pseudo(), { description = "Toggle pseudo-tiling" })
-hl.bind(MAIN_MOD_KEY .. " + SHIFT + v", hl.dsp.layout("togglesplit"), { description = "Toggle split direction" })
+hl.bind(MAIN_MOD_KEY .. " + v", hl.dsp.layout("togglesplit"), { description = "Toggle split direction" })
 
 -- Screenshots
 -- hl.bind("CTRL + SHIFT + PRINT",     hl.dsp.exec_cmd("hyprshot -m output"))
